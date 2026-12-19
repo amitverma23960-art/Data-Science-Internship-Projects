@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Data Cleaning Dashboard</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div>
+            <h1>Netflix Data Cleaning Dashboard</h1>
+            <p>Data Science Internship Project | Amit Verma</p>
+        </div>
+        <span class="status">Data Cleaned</span>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Dataset Overview</h2>
+            <p>Analysis of Netflix Movies and TV Shows dataset after data cleaning and preprocessing.</p>
+        </section>
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>Total Titles</h3>
+                <p id="totalTitles">7,787</p>
+            </div>
+
+            <div class="card">
+                <h3>Movies</h3>
+                <p id="totalMovies">Loading...</p>
+            </div>
+
+            <div class="card">
+                <h3>TV Shows</h3>
+                <p id="totalShows">Loading...</p>
+            </div>
+
+            <div class="card">
+                <h3>Duplicate Records</h3>
+                <p>0</p>
+            </div>
+
+        </section>
+
+        <section class="panel">
+            <h2>Missing Values Report</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Column</th>
+                            <th>Before Cleaning</th>
+                            <th>After Cleaning</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="missingTable">
+                        <tr>
+                            <td>Director</td>
+                            <td>2,389</td>
+                            <td>0</td>
+                        </tr>
+                        <tr>
+                            <td>Cast</td>
+                            <td>718</td>
+                            <td>0</td>
+                        </tr>
+                        <tr>
+                            <td>Country</td>
+                            <td>507</td>
+                            <td>0</td>
+                        </tr>
+                        <tr>
+                            <td>Date Added</td>
+                            <td>10</td>
+                            <td>0</td>
+                        </tr>
+                        <tr>
+                            <td>Rating</td>
+                            <td>7</td>
+                            <td>0</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="section-heading">
+                <div>
+                    <h2>Cleaned Dataset Preview</h2>
+                    <p>First 10 records from the cleaned dataset.</p>
+                </div>
+
+                <a href="../output/netflix_cleaned.csv" download class="download-btn">
+                    Download CSV
+                </a>
+            </div>
+
+            <div class="table-wrapper">
+                <table id="previewTable">
+                    <thead>
+                        <tr>
+                            <th>Show ID</th>
+                            <th>Title</th>
+                            <th>Type</th>
+                            <th>Country</th>
+                            <th>Release Year</th>
+                            <th>Rating</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="previewBody">
+                        <tr>
+                            <td colspan="6">Loading dataset...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Netflix Data Cleaning Project | Created by Amit Verma</p>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

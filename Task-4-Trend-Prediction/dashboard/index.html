@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Trend Prediction Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Netflix Trend Prediction Dashboard</h1>
+        <p>Historical Content Analysis & Future Trend Prediction</p>
+    </header>
+
+    <main>
+        <section class="summary">
+            <div class="card">
+                <h3>Dataset</h3>
+                <p>Netflix Titles</p>
+            </div>
+
+            <div class="card">
+                <h3>Analysis</h3>
+                <p>Yearly Trends</p>
+            </div>
+
+            <div class="card">
+                <h3>Prediction</h3>
+                <p>2022 – 2026</p>
+            </div>
+        </section>
+
+        <section class="chart-section">
+            <h2>Historical Content Trends</h2>
+            <img src="../output/content_trends.png"
+                 alt="Netflix Historical Content Trends">
+        </section>
+
+        <section class="chart-section">
+            <h2>Future Trend Prediction</h2>
+            <img src="../output/future_trend_prediction.png"
+                 alt="Netflix Future Trend Prediction">
+        </section>
+
+        <section class="prediction">
+            <h2>Future Predictions</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Year</th>
+                        <th>Predicted Content</th>
+                    </tr>
+                </thead>
+
+                <tbody id="predictionTable"></tbody>
+            </table>
+
+            <p class="note">
+                Note: These are illustrative estimates from a simple
+                Linear Regression model, not actual Netflix forecasts.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Data Science Internship | Task 4 - Trend Prediction</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

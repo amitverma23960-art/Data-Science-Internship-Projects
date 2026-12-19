@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix EDA Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Netflix Data Analysis Dashboard</h1>
+        <p>Exploratory Data Analysis | Data Science Project</p>
+    </header>
+
+    <main>
+        <section class="cards">
+            <div class="card">
+                <h3>Total Titles</h3>
+                <p>7,787</p>
+            </div>
+
+            <div class="card">
+                <h3>Movies</h3>
+                <p>5,377</p>
+            </div>
+
+            <div class="card">
+                <h3>TV Shows</h3>
+                <p>2,410</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Columns</h3>
+                <p>12</p>
+            </div>
+        </section>
+
+        <section class="chart-section">
+            <h2>Movies vs TV Shows</h2>
+            <img src="../output/content_distribution.png"
+                 alt="Movies and TV Shows chart">
+        </section>
+
+        <section class="chart-section">
+            <h2>Top 10 Countries</h2>
+            <img src="../output/top_countries.png"
+                 alt="Top 10 countries chart">
+        </section>
+
+        <section class="summary">
+            <h2>Key Findings</h2>
+            <ul>
+                <li>Netflix dataset contains 7,787 titles.</li>
+                <li>Movies are more numerous than TV Shows.</li>
+                <li>United States has the highest content count.</li>
+                <li>India ranks second in the country analysis.</li>
+                <li>The dataset contains 12 columns.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Netflix EDA Project | Created by Amit Verma</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
